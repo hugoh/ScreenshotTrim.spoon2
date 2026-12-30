@@ -1,0 +1,7 @@
+{
+  "name": "ScreenshotTrim",
+  "author": "Hugo Haas",
+  "version": "0.0.0",
+  "description": "Takes screenshots and trims their plain borders before copying them",
+  "minimumHSVersion": "2.0.0"
+}
